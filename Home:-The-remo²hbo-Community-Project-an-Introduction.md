@@ -1,1 +1,4 @@
-Welcome to the remo2hbo-wiki wiki!
+Mobile hospitals facilitate health care in remote regions with little or no infrastructure. The medical instruments in mobile hospitals must be especially robust and maintainable. The **remo²hbo** (**repairable patient monitoring in mobile hospital boxes**) project approach for mobile hospitals in these regions is to develop innovative and open-source solutions for a robust, affordable and repairable patient monitoring in a mobile hospital. This will allow us to implement important diagnostic and therapy monitoring procedures flexibly and on a long-term basis even in regions of crisis and conflict.
+
+This wiki aims to provide background information on the technical requirements for realizing a robust and maintainable patient monitoring system. Furthermore, the wiki will provide a space for community members to collect and share their ideas on solutions with regard to these requirements. 
+
