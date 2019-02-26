@@ -10,3 +10,15 @@
 | Dust        | particle size and particle per cubic meter | all particle sizes, high exposure | all particle sizes, very high exposure | sand storm   | fine dust particles and sand, sand storms |
 
 *Resilience*: instrument must be shock-resistant. 
+
+* Casing concept by J.B.
+
+*Sample* 
+
+*Pros*
+
+*Cons*
+
+*Further questions*
+
+*Comments*
