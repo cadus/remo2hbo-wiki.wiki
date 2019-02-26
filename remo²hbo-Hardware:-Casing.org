@@ -19,12 +19,48 @@ A 1.5 Liter angular plastic bottle with rubber rings for mounting. A mounting ri
 
 A panel is attached to the cap using 3 mm screws.
 
-The foot at the bottom of the bottle contains a steel spring, which provides the panel with loose stability in order to absorb shocks 
+The foot at the bottom of the bottle contains a steel spring, which provides the panel with loose stability in order to absorb shocks.
+
+The plate that I used has two openings/spaces for 5x/ cm perforated plates. A RasPiB would also fit.
+
+A button is attached to the edge of the plate and can be pushed through the plastic.
+
+The NeoPixelLED is visible through the plastic. An OLED is also feasible to display heart monitoring etc.
 
 *Pros*
+- Plastic bottle only costs 0.25€ deposit. Replacement can be found in many countries very easily.
+- You can find small plastic bottles with large openings on the Internet starting at about 1€.
+- In addition to the plate etc (I can only estimate about 3-10€) and the silicone glue which would be required for any changes, we only have a few euros in total costs per casing. Ideally, we would have one casing type for everything.
+- It is unique, robust, cheap, lightweight, and can float.
 
 *Cons*
+
+*Further suggestions*
+1. Wenn für einen Transport, oder die Luftfracht sowie den Abwurf vor Ort, Behälter benötigt/benutzt werden, wäre hier der erste Ansatz ein Behälter zu nehmen, der dann auch als Ersatzgehäuse verfügbar wäre:
+    * Verbandsmaterial, Medikamente, kleine Geräte, OP-Teile usw, werden in PET-Dosen stossfest und wasserdicht verpackt. Viele gleiche Dosen werden zusammengebunden.
+    * Bei einer schlechten Landung gehen evtl. nur einige der äusseren PETs kaputt, in der Mitte sind die RasPis usw. noch OK
+    * Wenn alles heile ankommt habt Ihr auch einen OPTisch, Urinbeutel, Suppentassen und Salatschüsseln aus PET transportiert… also Mehrfachverwendung (Nutzungs-Reihenfolge prüfen).
+2. alle Sensoren  werden ohne Stecker fest angelötet:
+    * Optional und besser für den schellen Servicefall, die Stecker innen liegend verbinden/stecken/verkleben.
+    * An der Flasche hängen dann mehrere Kabel mit den Sensoren: Das ist in der Praxis unhandlich, aber robust und preiswerter. Darum ist hier die Handhabung im Feld zu prüfen (wie handlich für ÄrztInnen…)
+3. Für notwendige Kabel:
+    * Im Idealfall nur ein Kabel-Typ, um Ersatzteilhaltung zu reduzieren
+4. Für notwendige Stecker:
+    * einen USB-Stecker am Kabel aus dem Gehäuse kommen lassen 
+    * ist das Teil defekt wird ein neues Kabel eingelötet/eingeklebt
 
 *Further questions*
 
 *Comments*
+
+** 1. C.F.:
+*Instead of plastic bottles use clip-and-close cans:*
+    - - etwas teurer ca 3 €
+    - + kein Silikon/ Klebstoff zum öffnen und verschließen nötig
+    - + stabiler
+    - + Größenauswahl
+    - + stapelbar
+    - + Platinen könnten im Grunde mit regulären Abstandsbolzen verschraubt werden
+*Wouldn't a Pi zero be sufficient?*
+    - + reduce costs
+    - + reduce power usage
