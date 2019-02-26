@@ -4,8 +4,8 @@ Mobile hospitals facilitate health care in remote regions with little or no infr
 This wiki aims to provide background information on the technical requirements for realizing a robust and maintainable patient monitoring system. Furthermore, the wiki will provide a space for community members to collect and share their ideas on solutions with regard to these requirements. 
 
 # Table of Contents
-[remo²hbo Software](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Software)
-[remo²hbo Hardware](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware)
-[remo²hbo Measuring Electronics](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Measuring-Electronics)
+*[remo²hbo Software](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Software)
+*[remo²hbo Hardware](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware)
+*[remo²hbo Measuring Electronics](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Measuring-Electronics)
 
 
