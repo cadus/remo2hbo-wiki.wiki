@@ -5,4 +5,7 @@ This wiki aims to provide background information on the technical requirements f
 
 # Table of Contents
 [remo²hbo Software](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Software)
+[remo²hbo Hardware](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware)
+[remo²hbo Measuring Electronics](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Measuring-Electronics)
+
 
