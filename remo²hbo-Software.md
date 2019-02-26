@@ -1,1 +1,1 @@
-text
+The software for the signal display of the remo²hbo - repairable patient monitoring in mobile hospital boxes.
