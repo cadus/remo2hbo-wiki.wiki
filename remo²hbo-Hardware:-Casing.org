@@ -15,6 +15,12 @@
 
 *Sample* 
 
+A 1.5 Liter angular plastic bottle with rubber rings for mounting. A mounting ring is fastened to the inside of the bottle (in my prototype with adhesive tape, but silicone would be preferable).
+
+A panel is attached to the cap using 3 mm screws.
+
+The foot at the bottom of the bottle contains a steel spring, which provides the panel with loose stability in order to absorb shocks 
+
 *Pros*
 
 *Cons*
