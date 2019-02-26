@@ -1,0 +1,12 @@
+* Technical requirements
+
+*Durability*: instrument must be shielded against moisture, water, fine dust particles,  and high temperatures. The following conditions apply:
+
+| Parameter   | Unit                                       | Constant operation                | Tolerance (30 minutes)                 | Transport    | Notes                                     |
+|-------------|--------------------------------------------|-----------------------------------|----------------------------------------|--------------|-------------------------------------------|
+| Temperature | °C                                         | -5 to 50                          | -10 to 60                              | -10 to 80    |                                           |
+| Moisture    | %                                          | 100                               | 100                                    | 100          |                                           |
+| Water       | m water column                             | splash water                      | rain                                   | splash water |                                           |
+| Dust        | particle size and particle per cubic meter | all particle sizes, high exposure | all particle sizes, very high exposure | sand storm   | fine dust particles and sand, sand storms |
+
+*Resilience*: instrument must be shock-resistant. 
