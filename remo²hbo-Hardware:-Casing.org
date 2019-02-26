@@ -12,8 +12,7 @@
 *Resilience*: instrument must be shock-resistant. 
 
 * Casing concept by J.B.
-
-*Sample* 
+** Idea
 
 A 1.5 Liter angular plastic bottle with rubber rings for mounting. A mounting ring is fastened to the inside of the bottle (in my prototype with adhesive tape, but silicone would be preferable).
 
@@ -27,15 +26,15 @@ A button is attached to the edge of the plate and can be pushed through the plas
 
 The NeoPixelLED is visible through the plastic. An OLED is also feasible to display heart monitoring etc.
 
-*Pros*
+** Pros
 - Plastic bottle only costs 0.25€ deposit. Replacement can be found in many countries very easily.
 - You can find small plastic bottles with large openings on the Internet starting at about 1€.
 - In addition to the plate etc (I can only estimate about 3-10€) and the silicone glue which would be required for any changes, we only have a few euros in total costs per casing. Ideally, we would have one casing type for everything.
 - It is unique, robust, cheap, lightweight, and can float.
 
-*Cons*
+** Cons
 
-*Further suggestions*
+** Further suggestions
 1. Wenn für einen Transport, oder die Luftfracht sowie den Abwurf vor Ort, Behälter benötigt/benutzt werden, wäre hier der erste Ansatz ein Behälter zu nehmen, der dann auch als Ersatzgehäuse verfügbar wäre:
     * Verbandsmaterial, Medikamente, kleine Geräte, OP-Teile usw, werden in PET-Dosen stossfest und wasserdicht verpackt. Viele gleiche Dosen werden zusammengebunden.
     * Bei einer schlechten Landung gehen evtl. nur einige der äusseren PETs kaputt, in der Mitte sind die RasPis usw. noch OK
@@ -49,11 +48,15 @@ The NeoPixelLED is visible through the plastic. An OLED is also feasible to disp
     * einen USB-Stecker am Kabel aus dem Gehäuse kommen lassen 
     * ist das Teil defekt wird ein neues Kabel eingelötet/eingeklebt
 
-*Further questions*
+** Further questions
+1. Was muss alles in eine Einheit? (Stromversorgung oder Akku auch?)
+2. reicht nicht ein ESP32 pro Patient, der ist mindestens mal kleiner ist als ein Arduino? 
+3. Reicht die natürliche Kühlung? (direkte LuftKühlung geht nicht; bei Wasserkühlung wäre ein Metalleinsatz sinnvoll…= mehr Herausforderung)
+4. Welche Stecker sind unvermeidbar? 
+5. Können weltweit verfügbare Kabel genutzt werden? (z.B. USB oder auch KAT5-Patchkabel…) 
 
-*Comments*
-
-** 1. C.F.:
+** *Comments*
+*** 1. C.F.:
 *Instead of plastic bottles use clip-and-close cans:*
     - - etwas teurer ca 3 €
     - + kein Silikon/ Klebstoff zum öffnen und verschließen nötig
