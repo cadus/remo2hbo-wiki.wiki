@@ -35,35 +35,35 @@ The NeoPixelLED is visible through the plastic. An OLED is also feasible to disp
 ** Cons
 
 ** Further suggestions
-1. Wenn für einen Transport, oder die Luftfracht sowie den Abwurf vor Ort, Behälter benötigt/benutzt werden, wäre hier der erste Ansatz ein Behälter zu nehmen, der dann auch als Ersatzgehäuse verfügbar wäre:
-    * Verbandsmaterial, Medikamente, kleine Geräte, OP-Teile usw, werden in PET-Dosen stossfest und wasserdicht verpackt. Viele gleiche Dosen werden zusammengebunden.
-    * Bei einer schlechten Landung gehen evtl. nur einige der äusseren PETs kaputt, in der Mitte sind die RasPis usw. noch OK
-    * Wenn alles heile ankommt habt Ihr auch einen OPTisch, Urinbeutel, Suppentassen und Salatschüsseln aus PET transportiert… also Mehrfachverwendung (Nutzungs-Reihenfolge prüfen).
-2. alle Sensoren  werden ohne Stecker fest angelötet:
-    * Optional und besser für den schellen Servicefall, die Stecker innen liegend verbinden/stecken/verkleben.
-    * An der Flasche hängen dann mehrere Kabel mit den Sensoren: Das ist in der Praxis unhandlich, aber robust und preiswerter. Darum ist hier die Handhabung im Feld zu prüfen (wie handlich für ÄrztInnen…)
-3. Für notwendige Kabel:
-    * Im Idealfall nur ein Kabel-Typ, um Ersatzteilhaltung zu reduzieren
-4. Für notwendige Stecker:
-    * einen USB-Stecker am Kabel aus dem Gehäuse kommen lassen 
-    * ist das Teil defekt wird ein neues Kabel eingelötet/eingeklebt
+1. If containers are needed for transport and drop-off on site, these containers could also serve as replacement casings:
+    * Bandages, medicine, small instruments, operational equipment, etc. are packaged as shock-resistant and waterproof in plastic cans. Many similar plastic cans are bundled.
+    * In case of bad landing, only outer plastic casings are damaged, while RasPis etc. remain intact.
+    * If everything arrives intact, you also have a plastic operating table, urine sack, soup cups -> multiple use.
+2. All sensors are attached without plugs:
+    * Optional and better for fast servicing, connect/attach/glue the plugs on the inside.
+    * Several cables with sensors are then attached to the bottle: this is cumbersome in practice, but otherwise robus and cheaper. Thus, the handling in the field should be tested.
+3. For necessary cables:
+    * Ideally just one type of cable, in order to reduce spares inventory
+4. For necessary plugs:
+    * have a usb-plug protrude from the casing on a cable
+    * if this part is defect, a new cable can be soldered/glued in
 
 ** Further questions
-1. Was muss alles in eine Einheit? (Stromversorgung oder Akku auch?)
-2. reicht nicht ein ESP32 pro Patient, der ist mindestens mal kleiner ist als ein Arduino? 
-3. Reicht die natürliche Kühlung? (direkte LuftKühlung geht nicht; bei Wasserkühlung wäre ein Metalleinsatz sinnvoll…= mehr Herausforderung)
-4. Welche Stecker sind unvermeidbar? 
-5. Können weltweit verfügbare Kabel genutzt werden? (z.B. USB oder auch KAT5-Patchkabel…) 
+1. Which parts must be contained in one unit? (power supply only or battery pack as well?)
+2. Isn't one ESP32 per patient enough, which would be smaller than an Arduino? 
+3. Is natural cooling sufficient? (direct cooling is not possible; A metal insert would make sense for water cooling...=more challenges)
+4. Which plugs can be avoided? 
+5. Can globally available cables be used? (e.g. USB or CAT5 patch cable…) 
 
 ** *Comments*
 *** 1. C.F.:
 *Instead of plastic bottles use clip-and-close cans:*
-    - - etwas teurer ca 3 €
-    - + kein Silikon/ Klebstoff zum öffnen und verschließen nötig
-    - + stabiler
-    - + Größenauswahl
-    - + stapelbar
-    - + Platinen könnten im Grunde mit regulären Abstandsbolzen verschraubt werden
+    - - slightly more expensive at ca. 3 €
+    - + no silicone/glue for opening and sealing necessary
+    - + more stable
+    - + more sizes available
+    - + stackable
+    - + boards can basically be attached with regular distance bolts
 *Wouldn't a Pi zero be sufficient?*
     - + reduce costs
     - + reduce power usage
