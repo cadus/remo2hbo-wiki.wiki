@@ -1,4 +1,4 @@
-* Technical Requirements
+## Technical Requirements
 
 Electronic patient monitoring will require data to be collected with regard to
 1. temperature
