@@ -1,0 +1,5 @@
+* Technical Requirements
+Die Blutdruckmanschette für die Patienten macht es notwendig, dass Luft in und aus dem Gehäuse gepumpt wird. Da das natürlich Probleme mit Feinstaub verursacht, wären hier die Fragen:
+* Wäre beispielsweise eine Konstruktion aus Labyrinthgängen plus Luftfilter sinnvoll?
+* Wer kennt sich mit Luftfilterung aus und hätte hier Anregungen?
+* Was gibt es noch für Möglichkeiten für sauberes Ein- und Ausblasen der Luft?
