@@ -19,3 +19,6 @@ The signals should be collected at constant sampling rates. The four basic vital
 
 * When collecting blood pressure using a blood pressure cuff, the maximum sampling rate is ca. 1 minute as there is danger of blood clot. 
 * An additional nice-to-have parameter would be capnometry. 
+
+# Possible Solution Suggestions:
+Please feel free to post your suggestions here or comment/post questions on existing suggestions posted by others.
