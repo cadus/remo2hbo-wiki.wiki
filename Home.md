@@ -5,6 +5,20 @@ This wiki aims to provide background information on the **technical requirements
 
 Furthermore, the wiki provides a space for community members to collect and share their ideas on solutions with regard to these requirements. 
 
+## General non-functional Requirements
+
+#### Transportability
+
+The units must be stand-alone and functioning autonomously during transport (must-have).
+The units must be shock resistant during transport and use in the field.
+
+#### Maintainability and repairability
+
+- The user manual must be available online
+- The repair manual must be available online
+- All components are open source (hardware and software)
+- Parts must be as interchangable as possible (versus durability)
+
 # Table of Contents
 * [remo²hbo Software](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Software)
 * [remo²hbo Hardware](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware)
