@@ -1,5 +1,5 @@
 * Technical Requirements
-An der Patientenbox sollen die Verläufe der Vitaldaten über die letzten 8-12 Std. dargestellt werden können. Zusätzlich sollen diese langfristig extern für alle Patienten gespeichert werden. Dafür wäre eine LAN-Buchse nötig, da LAN zuverlässiger ist als Blutooth. Hierfür stellt sich die Frage:
+Für die Weiterleitung für eine weiterbehandelnde Einrichtung kann/soll/muss ein Reporting möglich sein. An der Patientenbox sollen die Verläufe der Vitaldaten über die letzten 8-12 Std. dargestellt werden können. Zusätzlich sollen diese langfristig extern für alle Patienten gespeichert werden. Dafür wäre eine LAN-Buchse nötig, da LAN zuverlässiger ist als Blutooth. Hierfür stellt sich die Frage:
 - Da es Probleme mit der Nutzung LAN und Bluetooth auf einem Chip gibt, wie lassen sich dennoch beide verwenden? 
 
 * Possible Solution Suggestions:
