@@ -1,4 +1,10 @@
 * Technical Requirements
+** Display of vital data on the patient box
+The visualization of vital data must be displayed on the display directly at the patient's bed. The patient box should display the vital data over the course of the past 8-12 hours.
+
+** Display of vital data on the mobile/terminal device
+The visualization of vital data must be displayed on mobile devices. The mobile/terminal device should display all vital signs of all patient displays/patient boxes. This remote monitoring must be possible at a distance of at least 50 meters. Data transmission might be disrupted by military radio scramblers.
+
 As the display must be suitable for operating procedures, it's important that it is waterproof and operable while wearing gloves. This leaves us with the following questions:
 - Which resistive displays exist for medical application and a RasPi that are at least 7" or 10" in size?
 - Are there alternatives that would allow us to make a display resistive? For example sheeting or film?
