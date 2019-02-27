@@ -1,7 +1,7 @@
 * Technical Requirements
-Die Geräte sollen möglichst energieeffizient laufen. Die Endgeräte sollen möglichst wenig belastet werden.
-- Was für Erfahrungen und Vorschläge habt ihr zu verschiedenen Akkus?
-- Wie lassen sich diese im Gehäuse einbauen?
+The units should be as energy efficient as possible. The terminal devices should draw as little energy as possible. 
+- What are your experiences and suggestions with regard to different battery packs?
+- How can these be integrated in a casing?
 
 * Possible Solution Suggestions:
 Please feel free to post your suggestions here or comment/post questions on existing suggestions posted by others.
