@@ -1,5 +1,5 @@
 * Technical Requirements
-Die Geräte sollen möglichst energieeffizient laufen
+Die Geräte sollen möglichst energieeffizient laufen. Die Endgeräte sollen möglichst wenig belastet werden.
 - Was für Erfahrungen und Vorschläge habt ihr zu verschiedenen Akkus?
 - Wie lassen sich diese im Gehäuse einbauen?
 
