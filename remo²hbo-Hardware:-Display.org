@@ -1,7 +1,7 @@
 * Technical Requirements
-Da das Display OP-tauglich sein muss, ist es wichtig, dass es wasserfest ist und mit Handschuhen bedienbar. Hier wären folgende Fragen zu klären:
-- Was für resistive Displays für die Medizinanwendung und einen RasPi gibt es, die mindestens 7“ oder 10“ groß sind?
-- Gibt es Alternativen, die ein Display resistiv gestalten? Beispielsweise Folie?
+As the display must be suitable for operating procedures, it's important that it is waterproof and operable while wearing gloves. This leaves us with the following questions:
+- Which resistive displays exist for medical application and a RasPi that are at least 7" or 10" in size?
+- Are there alternatives that would allow us to make a display resistive? For example sheeting or film?
 
 
 * Possible Solution Suggestions:
