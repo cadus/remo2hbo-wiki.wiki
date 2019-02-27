@@ -4,5 +4,6 @@
 * [remo²hbo Hardware](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware)
     * [remo²hbo Hardware: Casing](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Casing)
     * [remo²hbo Hardware: Air Filter](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Air-Filter)
+    * [remo²hbo Hardware: Display](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Display)
 * [remo²hbo Measuring Electronics](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Measuring-Electronics)
 
