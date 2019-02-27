@@ -1,6 +1,6 @@
 * Technical Requirements
-Für die Weiterleitung für eine weiterbehandelnde Einrichtung kann/soll/muss ein Reporting möglich sein. An der Patientenbox sollen die Verläufe der Vitaldaten über die letzten 8-12 Std. dargestellt werden können. Zusätzlich sollen diese langfristig extern für alle Patienten gespeichert werden. Dafür wäre eine LAN-Buchse nötig, da LAN zuverlässiger ist als Blutooth. Hierfür stellt sich die Frage:
-- Da es Probleme mit der Nutzung LAN und Bluetooth auf einem Chip gibt, wie lassen sich dennoch beide verwenden? 
+Reporting of patient data is necessary and important for further treatment in another medical facility. The patient box should be able to display all vital data over the course of the last 8-12 hours. Furthermore, these must be stored externally for the long-term for all patients. This would require a LAN socket, as LAN is more reliable than Bluetooth. This leaves us with the following question:
+- As the combined use of LAN and Bluetooth on one chip is problematic, what will allow us to use both of these?
 
 * Possible Solution Suggestions:
 Please feel free to post your suggestions here or comment/post questions on existing suggestions posted by others.
