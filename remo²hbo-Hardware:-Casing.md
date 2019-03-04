@@ -1,4 +1,4 @@
-[German translation/ deutsche Übersetzung](https://github.com/cadus/remo2hbo-wiki/wiki/Das-remo%C2%B2hbo-ProjeKt---eine-Einf%C3%BChrung)
+[German translation/ deutsche Übersetzung](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Geh%C3%A4use)
 
 # Technical requirements
 
