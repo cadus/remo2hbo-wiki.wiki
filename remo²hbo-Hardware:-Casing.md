@@ -1,4 +1,6 @@
-* Technical requirements
+[German translation/ deutsche Übersetzung](https://github.com/cadus/remo2hbo-wiki/wiki/Das-remo%C2%B2hbo-ProjeKt---eine-Einf%C3%BChrung)
+
+# Technical requirements
 
 *Durability*: instrument must be shielded against moisture, water, fine dust particles,  and high temperatures. The following conditions apply:
 
@@ -11,8 +13,8 @@
 
 *Resilience*: instrument must be shock-resistant. 
 
-* Casing concept by J.B.
-** Idea
+# Casing concept by J.B.
+## Idea
 
 A 1.5 Liter angular plastic bottle with rubber rings for mounting. A mounting ring is fastened to the inside of the bottle (in my prototype with adhesive tape, but silicone would be preferable).
 
@@ -26,15 +28,15 @@ A button is attached to the edge of the plate and can be pushed through the plas
 
 The NeoPixelLED is visible through the plastic. An OLED is also feasible to display heart monitoring etc.
 
-** Pros
+## Pros
 - Plastic bottle only costs 0.25€ deposit. Replacement can be found in many countries very easily.
 - You can find small plastic bottles with large openings on the Internet starting at about 1€.
 - In addition to the plate etc (I can only estimate about 3-10€) and the silicone glue which would be required for any changes, we only have a few euros in total costs per casing. Ideally, we would have one casing type for everything.
 - It is unique, robust, cheap, lightweight, and can float.
 
-** Cons
+## Cons
 
-** Further suggestions
+## Further suggestions
 1. If containers are needed for transport and drop-off on site, these containers could also serve as replacement casings:
     * Bandages, medicine, small instruments, operational equipment, etc. are packaged as shock-resistant and waterproof in plastic cans. Many similar plastic cans are bundled.
     * In case of bad landing, only outer plastic casings are damaged, while RasPis etc. remain intact.
@@ -48,22 +50,29 @@ The NeoPixelLED is visible through the plastic. An OLED is also feasible to disp
     * have a usb-plug protrude from the casing on a cable
     * if this part is defect, a new cable can be soldered/glued in
 
-** Further questions
+## Further questions
 1. Which parts must be contained in one unit? (power supply only or battery pack as well?)
 2. Isn't one ESP32 per patient enough, which would be smaller than an Arduino? 
 3. Is natural cooling sufficient? (direct cooling is not possible; A metal insert would make sense for water cooling...=more challenges)
 4. Which plugs can be avoided? 
 5. Can globally available cables be used? (e.g. USB or CAT5 patch cable…) 
 
-** *Comments*
-*** 1. C.F.:
+## *Comments*
+### 1. C.F.:
 *Instead of plastic bottles use clip-and-close cans:*
-    - - slightly more expensive at ca. 3 €
-    - + no silicone/glue for opening and sealing necessary
-    - + more stable
-    - + more sizes available
-    - + stackable
-    - + boards can basically be attached with regular distance bolts
+     - slightly more expensive at ca. 3 €
+
+     + no silicone/glue for opening and sealing necessary
+
+     + more stable
+
+     + more sizes available
+
+     + stackable
+
+     + boards can basically be attached with regular distance bolts
+
 *Wouldn't a Pi zero be sufficient?*
-    - + reduce costs
-    - + reduce power usage
+     + reduce costs
+
+     + reduce power usage
