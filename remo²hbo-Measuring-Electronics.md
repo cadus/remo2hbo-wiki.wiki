@@ -1,3 +1,5 @@
+[German translation/ deutsche Übersetzung](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Messtechnik)
+
 ## Technical Requirements
 
 Electronic patient monitoring will require data to be collected with regard to
