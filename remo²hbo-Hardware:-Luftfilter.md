@@ -21,7 +21,8 @@ Eine Blutdruckmanschette die zu Messung aufgepumpt wird nimmt geschätzt „500m
 Bleiben wir bei den angesagten 2 Minuten Abstand zwischen den Messungen (was zu prüfen ist) sind es 
 30x500ml=15.000ml= 15l Luft pro Stunde. 
 
-Für Schwebstofffilter ist das wenig. 
+Für Schwebstofffilter ist das wenig.
+ 
 Als Beispiel: In einigen Staubsaugern sind HEPA-Filter verbaut die >99,5% und mehr Partikel ausfiltern sollen. 
 Die Hepa-Filter sind meist erst nach dem Staubbeutel verbaut, bekommen also fast saubere Luft und filtern Feinstaub und Pollen. Darum halten die lange, sind aber teuer z.B. 30€. 
 Da wir „nur“ unsere Technik schützen müssen, und Patienten nicht direkt abhängig sind, ist zu prüfen welche Filter-Leistung unser Filter haben muss. 
