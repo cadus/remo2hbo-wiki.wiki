@@ -38,8 +38,11 @@ Hier ist zu prüfen, ob ein weiterer Luftdrucksensor vor dem Filter (Außendruck
 ## Geht es auch _„ohne“ Filter_? 
 
 Zwei Versuche zur Erklärung: 
-_Erster Versuch_: Blasen sie Zigarettenrauch (ohne Hilfsmittel wie Strohhalm usw) in eine leere Bierflasche. Beobachten Sie wie viel Rauch Sie rein blasen können. 
-_Zweiter Versuch_: Drücken Sie eine PET-Flasche zusammen und blasen Sie die Flasche mit Zigarettenrauch auf. Beobachten Sie wie lange es dauert bis die Schwebeteile sich abgesetzt haben. Führen sie den ersten Versuch in einer Versuchsreihe mit anderen Flaschenformen, Verschlusstypen, Etikettenformen usw. fort, um sicher zustellen, dass es keine Zufallsergebnisse sind. 
+
+_Erster Versuch_: 
+Blasen sie Zigarettenrauch (ohne Hilfsmittel wie Strohhalm usw) in eine leere Bierflasche. Beobachten Sie wie viel Rauch Sie rein blasen können. 
+_Zweiter Versuch_: 
+Drücken Sie eine PET-Flasche zusammen und blasen Sie die Flasche mit Zigarettenrauch auf. Beobachten Sie wie lange es dauert bis die Schwebeteile sich abgesetzt haben. Führen sie den ersten Versuch in einer Versuchsreihe mit anderen Flaschenformen, Verschlusstypen, Etikettenformen usw. fort, um sicher zustellen, dass es keine Zufallsergebnisse sind. 
 
 Beweisen oder widerlegen Sie:
 
