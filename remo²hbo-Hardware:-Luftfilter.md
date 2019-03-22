@@ -2,7 +2,9 @@
 
 # Technische Anforderungen
 Die Blutdruckmanschette für Patienten erfordert, dass Luft in das Gehäuse hinein und aus diesem heraus gepumpt wird. Da dies natürlich zu Problemen mit feinen Staubpartikeln führt, sind folgende Fragen relevant:
+
     * Wäre es sinnvoll, einen Luftfilter aus einer labyrinthartigen Struktur zu erstellen?
+
     * Wer hat spezielle Kenntnisse in Bezug auf Luftfilter und kann Vorschläge teilen?
     * Welche anderen Möglichkeiten gibt es, saubere Luft in das Gehäuse hinein und aus ihm heraus zu pumpen?
 # Mögliche Lösungsvorschläge:
@@ -18,9 +20,10 @@ Bleiben wir bei den angesagten 2 Minuten Abstand zwischen den Messungen (was zu 
 30x500ml=15.000ml= 15l Luft pro Stunde. 
 
 Für Schwebstofffilter ist das wenig. 
-Als Beispiel:In einigen Staubsaugern sind HEPA-Filter verbaut die >99,5% und mehr Partikel ausfiltern sollen. 
+Als Beispiel: In einigen Staubsaugern sind HEPA-Filter verbaut die >99,5% und mehr Partikel ausfiltern sollen. 
 Die Hepa-Filter sind meist erst nach dem Staubbeutel verbaut, bekommen also fast saubere Luft und filtern Feinstaub und Pollen. Darum halten die lange, sind aber teuer z.B. 30€. 
-Da wir „nur“ unsere Technik schützen müssen, und Patienten nicht direkt abhängig sind, ist zu prüfen welche Filter-Leistung unser Filter haben muss. Versagt der Filter, ist bei Standsturm bald die Blutdruckeinheit defekt, „mehr nicht“. 
+Da wir „nur“ unsere Technik schützen müssen, und Patienten nicht direkt abhängig sind, ist zu prüfen welche Filter-Leistung unser Filter haben muss. 
+Versagt der Filter, ist bei Standsturm bald die Blutdruckeinheit defekt, _„mehr nicht“_. 
 Hier sind die Kosten und der Aufwand zu vergleichen.
 
 Alle **Filtertypen**, die Schwebstoffe erfolgreich zurückhalten, **setzen sich zu**. 
@@ -31,6 +34,7 @@ Das Messergebnis wird sich mit steigender Verschmutzung schleichend verändern u
 Hier ist zu prüfen, ob ein weiterer Luftdrucksensor vor dem Filter (Außendruck) die Filterleistung überwacht und den Servicefall-Filterwechsel anzeigt. In einem robustem Einsatz kann sich keiner um die vorsorgliche Wartung der Filter kümmern, ein Fehlverhalten muss erkannt und angezeigt werden.
 
 Geht es auch _„ohne“ Filter_? 
+
 Zwei Versuche zur Erklärung: 
 _Erster Versuch_: Blasen sie Zigarettenrauch (ohne Hilfsmittel wie Strohhalm usw) in eine leere Bierflasche. Beobachten Sie wie viel Rauch Sie rein blasen können. 
 _Zweiter Versuch_: Drücken Sie eine PET-Flasche zusammen und blasen Sie die Flasche mit Zigarettenrauch auf. Beobachten Sie wie lange es dauert bis die Schwebeteile sich abgesetzt haben. Führen sie den ersten Versuch in einer Versuchsreihe mit anderen Flaschenformen, Verschlusstypen, Etikettenformen usw. fort, um sicher zustellen, dass es keine Zufallsergebnisse sind. 
