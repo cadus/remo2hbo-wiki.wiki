@@ -63,6 +63,7 @@ Da nur ca. 500ml je Messvorgang hin und herbewegt werden, ist zu testen wie gro�
 
 Da PET-Flaschen weltweit vorhanden sind, ist es ein Lösungsvorschlag der lokal für einen Sandsturm aufgebaut werden kann.
 
+# Atemlos...
 Ein anderer Grundgedanke ist, saubere Luft (oder ein Gasgemisch=Ausatemluft) dem Blutdruckgerät zuzuführen. 
 Für die alten mechanischen Geräte, mit dem Gummiball, auf die sich Ärzte gern verlassen, schlage ich vor die saubere Ausatemluft zu nutzen. 
 Ausgeatmete Luft ist relativ sauber (siehe Nasenhaare usw.) 
