@@ -35,7 +35,7 @@ Ein verstopfter Filter kann die Messergebnisse beeinflussen, denn wenn das Ansau
 Das Messergebnis wird sich mit steigender Verschmutzung schleichend verändern und somit wird der Fehler evtl. nicht erkannt. 
 Hier ist zu prüfen, ob ein weiterer Luftdrucksensor vor dem Filter (Außendruck) die Filterleistung überwacht und den Servicefall-Filterwechsel anzeigt. In einem robustem Einsatz kann sich keiner um die vorsorgliche Wartung der Filter kümmern, ein Fehlverhalten muss erkannt und angezeigt werden.
 
-Geht es auch _„ohne“ Filter_? 
+## Geht es auch _„ohne“ Filter_? 
 
 Zwei Versuche zur Erklärung: 
 _Erster Versuch_: Blasen sie Zigarettenrauch (ohne Hilfsmittel wie Strohhalm usw) in eine leere Bierflasche. Beobachten Sie wie viel Rauch Sie rein blasen können. 
