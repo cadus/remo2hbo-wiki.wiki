@@ -41,9 +41,9 @@ Hier ist zu prüfen, ob ein weiterer Luftdrucksensor vor dem Filter (Außendruck
 Zwei Versuche zur Erklärung: 
 
 ### _Erster Versuch_: 
-Blasen sie Zigarettenrauch (ohne Hilfsmittel wie Strohhalm usw) in eine leere Bierflasche. Beobachten Sie wie viel Rauch Sie rein blasen können. 
+Blasen sie Zigarettenrauch (ohne Hilfsmittel wie Strohhalm usw) in eine leere Bierflasche. Beobachten Sie, wie viel Rauch Sie rein blasen können. 
 ### _Zweiter Versuch_: 
-Drücken Sie eine PET-Flasche zusammen und blasen Sie die Flasche mit Zigarettenrauch auf. Beobachten Sie wie lange es dauert bis die Schwebeteile sich abgesetzt haben. 
+Drücken Sie eine PET-Flasche zusammen und blasen Sie die Flasche mit Zigarettenrauch auf. Beobachten Sie, wie lange es dauert bis die Schwebeteile sich abgesetzt haben. 
 
 Führen sie den ersten Versuch in einer Versuchsreihe mit anderen Flaschenformen, Verschlusstypen, Etikettenformen usw. fort, um sicher zustellen, dass es keine Zufallsergebnisse sind. 
 
@@ -57,25 +57,25 @@ Wenn wir nur relativ wenig „Austauschluft“ langsam ansaugen/ausblasen hat si
 Mit einem großem Volumen (der Flasche) reinigt sich die Luft schon etwas mehr selbst. 
 Sicher sind mehrere Flaschen in Reihe geschaltet mit einfachen Zwischen-Filtern (Mundschutz, Mullbinden, oder so) zwischen den Flaschen sinnvoll. 
 
-### Bauanleitung: 
+### Bauanleitung Flaschenfilter: 
 PET-Flaschen den Boden abschneiden, eine dünne Lage „Filtermatte“ über den Flaschenhals binden, die Flaschen ineinander stecken und abdichten (=Mehrkammersystem mit rel. großem Volumen).
-Sand sollte sich in der ersten Kammer, Staub in den weiteren Kammern sammeln. 
+Sand sollte sich in der ersten Kammer(Flasche), Staub in den weiteren Kammern sammeln. 
 Da nur ca. 500ml je Messvorgang hin und herbewegt werden, ist zu testen wie groß die Anordnung im Volumen sein muss. 
 
 Da PET-Flaschen weltweit vorhanden sind, ist es ein Lösungsvorschlag der lokal für einen Sandsturm aufgebaut werden kann.
 
 # Atemlos...
-Ein anderer Grundgedanke ist, saubere Luft (oder ein Gasgemisch=Ausatemluft) dem Blutdruckgerät zuzuführen. 
+Ein anderer Grundgedanke ist, saubere Luft (oder ein Gasgemisch = Ausatemluft) dem Blutdruckgerät zuzuführen. 
 Für die alten mechanischen Geräte, mit dem Gummiball, auf die sich Ärzte gern verlassen, schlage ich vor die saubere Ausatemluft zu nutzen. 
 Ausgeatmete Luft ist relativ sauber (siehe Nasenhaare usw.) 
 Die höhere Luftfeuchtigkeit ist für die Blutdruckgeräte kein Problem, weil nicht rostende Metalle für Tropeneinsätze verbaut sind. 
 ### Bauanleitung: 
-Einen Schlauchanschluss am Eingang des Gummiballs befestigen. An dem wird dann über einen Schlauch eine „geschlossene Plastiktüte“ angebracht. Über einen zweiten Schlauchanschluss, an der Tüte, mit einem (z.B. Fahrrad-) Ventil am Eingang, kann der Beutel aufgeblasen werden. 
+Einen Schlauchanschluss am Eingang des Gummiballs befestigen. An dem wird dann über einen Schlauch eine „geschlossene Plastiktüte“ angebracht. Über einen zweiten Schlauchanschluss, an der Tüte, mit einem Ventil (z.B. Fahrradventil oder Schlauchklemme) am Eingang, kann der Beutel aufgeblasen werden. 
 Für eine Messung wird die Luft aus dem Beutel gesaugt (500ml). 
 Messergebnisse werden nicht beeinflusst oder einfach durch den Arzt erkannt. 
 _(Leider: einen Gummiball mit Schlauchanschluss, gibt es bei den dt. Herstellern boso oder ERKA nicht. Der wäre eine Sonderanfertigung für Sandstürme, aber denkbar)._
 
-Atemluft in die Luftkammer vor unser Blutdruckgerät blasen, wäre als eine erste, sauber Füllung auch denkbar.
+Atemluft in den Flaschenfilter, vor unser Blutdruckgerät zu blasen, wäre eine erste, sauber Füllung. 
 
 Vorteile: 
  * Bei diesen Lösungen fallen wenig Materialkosten an. (nicht berechenbar!)
