@@ -50,13 +50,17 @@ Wenn wir den Lufteinlass und den Luftauslass des Blutdruckgerätes in einen Raum
 Wenn wir nur relativ wenig „Austauschluft“ langsam ansaugen/ausblasen hat sie sich schon etwas gereinigt. 
 Mit einem großem Volumen (der Flasche) reinigt sich die Luft schon etwas mehr selbst. 
 Sicher sind mehrere Flaschen in Reihe geschaltet mit einfachen Zwischen-Filtern (Mundschutz, Mullbinden, oder so) zwischen den Flaschen sinnvoll. 
-Bauanleitung: PET-Flaschen den Boden abschneiden, eine dünne Lage „Filtermatte“ über den Flaschenhals binden, die Flaschen ineinander stecken und abdichten (=Mehrkammersystem mit rel. großem Volumen) Sand sollte sich in der ersten Kammer, Staub in den weiteren Kammern sammeln. 
+
+Bauanleitung: 
+PET-Flaschen den Boden abschneiden, eine dünne Lage „Filtermatte“ über den Flaschenhals binden, die Flaschen ineinander stecken und abdichten (=Mehrkammersystem mit rel. großem Volumen).
+Sand sollte sich in der ersten Kammer, Staub in den weiteren Kammern sammeln. 
 Da nur ca. 500ml je Messvorgang hin und herbewegt werden, ist zu testen wie groß die Anordnung im Volumen sein muss. 
 
 Da PET-Flaschen weltweit vorhanden sind, ist es ein Lösungsvorschlag der lokal für einen Sandsturm aufgebaut werden kann.
 
 Ein anderer Grundgedanke ist, saubere Luft (oder ein Gasgemisch=Ausatemluft) dem Blutdruckgerät zuzuführen. 
-Für die alten mechanischen Geräte, mit dem Gummiball, auf die sich Ärzte gern verlassen, schlage ich vor die saubere Ausatemluft zu nutzen. Ausgeatmete Luft ist relativ sauber (siehe Nasenhaare usw.) 
+Für die alten mechanischen Geräte, mit dem Gummiball, auf die sich Ärzte gern verlassen, schlage ich vor die saubere Ausatemluft zu nutzen. 
+Ausgeatmete Luft ist relativ sauber (siehe Nasenhaare usw.) 
 Die höhere Luftfeuchtigkeit ist für die Blutdruckgeräte kein Problem, weil nicht rostende Metalle für Tropeneinsätze verbaut sind. 
 Bauanleitung: Einen Schlauchanschluss am Eingang des Gummiballs befestigen. An dem wird dann über einen Schlauch eine „geschlossene Plastiktüte“ angebracht. Über einen zweiten Schlauchanschluss, an der Tüte, mit einem (z.B. Fahrrad-) Ventil am Eingang, kann der Beutel aufgeblasen werden. 
 Für eine Messung wird die Luft aus dem Beutel gesaugt (500ml). 
