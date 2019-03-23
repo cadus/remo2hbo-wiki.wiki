@@ -70,8 +70,8 @@ Für die alten mechanischen Geräte, mit dem Gummiball, auf die sich Ärzte gern
 Ausgeatmete Luft ist relativ sauber (siehe Nasenhaare usw.) 
 Die höhere Luftfeuchtigkeit ist für die Blutdruckgeräte kein Problem, weil nicht rostende Metalle für Tropeneinsätze verbaut sind. 
 ### Bauanleitung: 
-Einen Schlauchanschluss am Eingang des Gummiballs befestigen. An dem wird dann über einen Schlauch eine „geschlossene Plastiktüte“ angebracht. Über einen zweiten Schlauchanschluss, an der Tüte, mit einem Ventil (z.B. Fahrradventil oder Schlauchklemme) am Eingang, kann der Beutel aufgeblasen werden. 
-Für eine Messung wird die Luft aus dem Beutel gesaugt (500ml). 
+Einen Schlauchanschluss am Eingang des Gummiballs befestigen. An dem wird dann über einen Schlauch eine „geschlossene Plastikbeutel“ angebracht. Über einen zweiten Schlauchanschluss, an dem Beutel, mit einem Ventil (z.B. Fahrradventil oder Schlauchklemme) am Eingang, kann der Beutel aufgeblasen werden. 
+Für eine Messung wird die Luft aus dem Beutel gesaugt (500ml). Der Beutel muß für jede Messung gefüllt werden.
 Messergebnisse werden nicht beeinflusst oder einfach durch den Arzt erkannt. 
 _(Leider: einen Gummiball mit Schlauchanschluss, gibt es bei den dt. Herstellern boso oder ERKA nicht. Der wäre eine Sonderanfertigung für Sandstürme, aber denkbar)._
 
