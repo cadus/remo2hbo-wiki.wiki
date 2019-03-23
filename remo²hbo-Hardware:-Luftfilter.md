@@ -58,10 +58,10 @@ Mit einem großem Volumen (der Flasche) reinigt sich die Luft schon etwas mehr s
 Sicher sind mehrere Flaschen in Reihe geschaltet mit einfachen Zwischen-Filtern (Mundschutz, Mullbinden, oder so) zwischen den Flaschen sinnvoll. 
 
 ### Bauanleitung Flaschenfilter: 
-PET-Flaschen den Boden abschneiden, eine dünne Lage „Filtermatte“ über den Flaschenhals binden, die Flaschen ineinander stecken und abdichten (=Mehrkammersystem mit rel. großem Volumen).
-Sand sollte sich in der ersten Kammer(Flasche), Staub in den weiteren Kammern sammeln. 
+PET-Flaschen den Boden abschneiden, eine dünne Lage „Filtermatte“ über den Flaschenhals binden, die Flaschen ineinander stecken und abdichten. Das Ergebnis wäre ein Mehrkammersystem mit rel. großem Volumen, vergleichbar mit einem Rohr mit Verwirbelungsbereichen durch Engstellen.  
+Die unterste Flasche bekommt einige Einlassöffnungen auf halber Flaschenhöhe. So kann der Flaschenturm auf dem Boden stehen. Jeder Flaschenhals ragt in die nächste Flasche hinein. Durch den dünnen Flaschenhals wird die Luft schnell strömen, danach langsamer und Staub kann absinken. 
+Sand sollte sich in der ersten Kammer(Flasche), Staub in den weiteren Kammern sammeln. Der Verschmutzungsgrad ist von aussen erkennbar.
 Da nur ca. 500ml je Messvorgang hin und herbewegt werden, ist zu testen wie groß die Anordnung im Volumen sein muss. 
-
 Da PET-Flaschen weltweit vorhanden sind, ist es ein Lösungsvorschlag der lokal für einen Sandsturm aufgebaut werden kann.
 
 # Atemlos...
@@ -75,7 +75,7 @@ Für eine Messung wird die Luft aus dem Beutel gesaugt (500ml).
 Messergebnisse werden nicht beeinflusst oder einfach durch den Arzt erkannt. 
 _(Leider: einen Gummiball mit Schlauchanschluss, gibt es bei den dt. Herstellern boso oder ERKA nicht. Der wäre eine Sonderanfertigung für Sandstürme, aber denkbar)._
 
-Atemluft in den Flaschenfilter, vor unser Blutdruckgerät zu blasen, wäre eine erste, sauber Füllung. 
+Atemluft kann auch in dem Flaschenfilter als erste Luft-Befüllung des Filters sinnvoll sein. 
 
 Vorteile: 
  * Bei diesen Lösungen fallen wenig Materialkosten an. (nicht berechenbar!)
@@ -87,3 +87,5 @@ Nachteil:
  * die Größe der Filtereinheit je Patient.
 
 Auch hier, wäre es sinnvoll die Filterleistung durch Sensoren zu überwachen.
+
+(Ich kann es nur theoretisch beschreiben, obwohl in meiner Werkstatt viel Staub und Sand wäre, ist dort kein Sandsturum zu simulieren.)
