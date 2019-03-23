@@ -90,9 +90,14 @@ Auch hier, wäre es sinnvoll die Filterleistung durch Sensoren zu überwachen.
 
 # Schlappe Luft-Konserve 
 Ein einfaches Prinzip wäre, _einen_ Plastikbeutel an Ansaug- und Auslassanschluss anzubringen. Der Beutel ist vergleichbar mit einer Luft-Konserve und wird über einen Ventilanschluss einmalig, mit sauberer Atemluft etwa zur Hälfte, gefüllt. In unserm Beispiel ca. 1 Liter Luft, in einem 3 Liter Beutel.
+Ab jetzt ist es ein geschlossenes System.
 
 Beim messen wird die Luft in die Manschette gepumpt, und dann zurück in den Beutel. Der Beutel darf nicht leer und nicht voll werden. 
-Das System soll „drucklos“ sein, um Messwerte nicht zu beeinflussen. Dennnoch entsteht ein "geringen" Überdruck. Wenn der Messwert zu stark beeinflusst wird, wäre ein weiterer Sensor erforderlich. Es muss sichergestellt sein das kein mechanischer Druck auf den Beutel ausgeübt wird. Es darf sich z.B. kein Patient drauflegen.
+Das System soll „drucklos“ sein, um Messwerte nicht zu beeinflussen. Dennnoch entsteht ein "geringer" Überdruck durch einfüllen von 1 Liter Atemluft. Wenn der Messwert zu stark beeinflusst wird, wäre ein weiterer Sensor erforderlich. Es muss sichergestellt sein das kein mechanischer Druck auf den Beutel ausgeübt wird. Es darf sich z.B. kein Patient drauflegen.
+(da ich den mechanischen Aufbau der Anlage nicht kenne ... nehmt es als Denkanstöße nicht als Lösung)
+
+Zu testen wäre, ob in einem geschlossenem System ein konstanter Überdruck das Messergebnis ändert.
+Dazu ein Versuch: eine Flasche Bier mit einem Restinhalt von 0,2l wird mit der Zunge abgedichtet. Dann geschütelt um den Innedruck zu erhöhen.
+Frage: bleibt es beim Messwert 0,2l?
 
 
-(Ich kann es nur theoretisch beschreiben, obwohl in meiner Werkstatt viel Staub und Sand wäre, ist dort kein Sandsturum zu simulieren.)
