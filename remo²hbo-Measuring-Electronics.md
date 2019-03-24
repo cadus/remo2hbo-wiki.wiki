@@ -26,16 +26,62 @@ The signals should be collected at constant sampling rates. The four basic vital
 Please feel free to post your suggestions here or comment/post questions on existing suggestions posted by others.
 
 
-JBde
-Hier kommen jetzt medezinische "Leihenannahmen" die aber für Hard und Software als Fragen im Raum stehen! 
+#  *JBde
+_Hier kommen jetzt medizinische "Leihen-Annahmen" die aber für Hard- und Software als Fragen/Vorschläge im Raum stehen! _
 
-### Die Messhäufigkeit ist genauer zu beschreiben.
- 
-Bei der Erstaufnahme eines Patienten kann es erforderlich sein eine Messung kurzfristig zu wiederholen. Z.B Fehler beim Anlegen der Maschette oder beim Umlagern usw. So kann eine sofortige Neumessung, von Hand ausgelöst, erforderlich sein. Dann wäre die 2MinutenGrenze nicht gut, sondern lästige Wartezeit.
+### Die Messhäufigkeit ist genauer zu beschreiben. 
+Hier ist die Häufigkeit der eigentlichen Messung und  der möglichen Messung (AD-converter) von der Anzeige = SamplingRate (Monitor)zu trennen.
+
+### NiBP 
+Bei der Erstaufnahme eines Patienten kann es erforderlich sein, eine Blutdruck-Messung kurzfristig zu wiederholen. Z.B durch Fehler beim Anlegen der Manschette oder beim Umlagern usw. So kann eine sofortige Neumessung wünschenswert sein. Dann wäre die 2Minuten min.SamplingRateMonitor nicht gut, sondern lästige Wartezeit. 
+Wird alle 2Minuten eine Messung ausgelöst... ist es med. nicht sinnvoll.
 
 Die Häufigkeit der automatischen Messungen muss eingestellt werden können.
 Am Tag= z.B. 15Min und in der Nacht =30Min. Je nach Notwendigkeit für den Patienten.
-
+Das bedeutet das die Messhäufigkeit seltener ist _(siehe auch Luftfilter/Luftmenge)_ und der letzte Messwert angezeigt bleibt.
 Da nicht alle automatischen Messungen gelingen, weil die Manschette verrutscht oder der Patient auf dem Schlauch zur Manschette liegt, ist eine "Richtig-Messerkennung" sinnvoll.
-Wird ein Fehler erkannt, ist der falsche Messwert in den Patientendaten von Hand zu löschen und sollte dann richtig von Hand eingetragen werden können.
-Da der Blutdruck schwanken kann, ist ein Referenzwert und die Schwankungsbreite (Voreinstellung z.B.20 mml Ausschlag) für den Patienten festzulegen.  Eine Messung kann als Referenz für den Patienen übernommen werden. Das kann bei er Erstaufname sein oder auch bei der Visite. Der Alarm richtigt sich nach den eingestellten Referenzwerten.
+Wird ein Fehler erkannt, ist der falsche Messwert nicht in die Patientendaten zu übernehmen. Es muss aber möglich sein (nur etwas falsche) Messfehler von Hand zu löschen und dann von Hand richtig einzutragen.
+Da der Blutdruck schwanken kann, ist ein Referenzwert und die Schwankungsbreite (Voreinstellung z.B.20 mmHg Ausschlag) für den Patienten festzulegen.  
+Eine Messung kann als Referenz für den Patienten übernommen werden. Das festlegen der Referenzen kann bei der Erstaufnahme, oder auch bei der Visite stattfinden. Defaultwerte sind voreingestellt aber änderbar.
+Der NiBP-Alarm und die Messfehlererkennung richten sich nach den eingestellten Referenzwerten.
+Ich schlage es so vor, weil ich Tastatureingaben am Bett minimieren will.
+
+
+_Analog ist es bei den anderen Werten._
+
+### Heart rate
+Ich nehme an, in der MonitorÜbersicht also dem PatientenRuheBildschirm werden alle Werte gleichzeitig dargestellt.
+Angezeigt wird in der x-Richtung eine Zeiteinheit, normal können z.B.5 Sek.eingestellt sein.
+Das wird ein voller Bildschirm. Es wäre gut wenn einzelne Kurven angezeigt werden können.
+Dann durch „eine Taste“ ein Sprung, zum letzten Alarm-Ereignis-Wert einer Kurve, einfach möglich ist.
+
+**Die x-Einheit kann geändert werden!? **
+Um die Herzkurve genauer zu betrachten, sollte die Zeit auch „kleiner“ als 5Sek. gewählt werden können. Um auch nur einen Ausschnitt eines Taktes zeigen zu können (wie klein, ist vom Messgerät/Frequenz und von med. Anforderungen abhängig).  
+Wenn ein max. Herz/Pulsschlag von 250 pro Minute bei Patienten angenommen wird. Sind es 
+60Sek./250 =0,24Sek für die Darstellung einer gesamten Kurve.  Dann sollte die x=Zeit auf 0,2Sek gespreizt werden können um eine gesamte Kurve darzustellen.
+Ob ein scrollen der Zeitachse sinnvoll ist, ist zu prüfen.
+Je nach Anzahl Pixel für x, also der Breite in Pixel für die Herz-KurvenAnzeige, ergibt sich die nötige Frequenz.
+Mit 800Pixel Breite für die Kurve wären 800Pixel in 0,24Sek anzuzeigen.
+Das sind 0,0003Sek. je Pixel also ca. 3.300Hz (AD-converter) für eine gesamte Kurve
+(bei 500PixelAnzeige-Auflösung  ca. 2,1kHz).
+
+Bei einem Puls von 75 können mit 1kHz 800 Pixel angezeigt werden.
+Ich sehe im Netz, das der „QRS-Komplexs“  <0,1s ist, aber auch, dass Q:<0,04s ausgewertet wird.
+Zudem sind Kurvenformen als Merkmale wichtig, die könnten bei langsamer Abtastrate oder kleiner Darstellung verloren gehen, oder mindestens verfälscht werden. Wie das bei Pixeln so üblich ist.
+_Ärzte gehen evtl. von den analogen Kurvenschreibern aus (oder vergleichbaren digitalen Systemen), die ein anderes Bild erstellen._
+
+Ich kenne noch nicht den geplanten Bildschirmaufbau und verwendeten Monitor
+Als Denk-Beispiel nehme ich mal den NX8048K070_011C 
+7.0'' Nextion Enhanced HMI Resistive&Capacitive Touch Display with Enclosure
+mit  Display Ressolution von 800x480 für ca. 90€.
+
+
+Fragen:
+- Ist die Lösung schon an anderer Stelle genauer beschrieben?
+- Mit den angenommen 1kHz wird das Signal bei Puls250 auf ca. drei Pixel „gestreckt“!? 
+- Da es einige Interpretationen bei einer EKG-Kurve gibt, ist die Frage wie hoch muss die Auflösung sein
+- Sind kurze Ausschläge und Kurvenformen mit kleinen Ausschlägen bei 1kHz sicher zu erkennen, wenn es evtl. nur 4 Pixel sind, die einen Kurventeil zeigen mit einer maximalen Spitze anzeigt, der ausgewertet wird. (wer geht bei vieren in der Mitte?)
+- Wenn genauer als 1kHz gemessen würde, muss dann die Kurve in der kleinen MonitorAuflösung „angepasst“ werden. So das die Maxwerte dargestellt werden, obwohl die Auflösung den Maxwert zufällig nicht zeigen würde?
+
+Ich möchte die Anforderungen nicht hoch treiben, sondern Fragen/wissen das 1kHz und die daraus folgende Auflösung ausreicht um Herz-Fehlfunktionen zu erkennen.
+Denn daraus ergibt sich ja die Speichermenge für die Langzeitaufzeichnung und die Datenmenge im Netz.
