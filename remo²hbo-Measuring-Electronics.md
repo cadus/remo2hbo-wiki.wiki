@@ -50,29 +50,40 @@ Ich schlage es so vor, weil ich Tastatureingaben am Bett minimieren will.
 _Analog ist es bei den anderen Werten._
 
 ### Heart rate
-Ich nehme an, in der MonitorÜbersicht also dem PatientenRuheBildschirm werden alle Werte gleichzeitig dargestellt.
-Angezeigt wird in der x-Richtung eine Zeiteinheit, normal können z.B.5 Sek.eingestellt sein.
-Das wird ein voller Bildschirm. Es wäre gut wenn einzelne Kurven angezeigt werden können.
-Dann durch „eine Taste“ ein Sprung, zum letzten Alarm-Ereignis-Wert einer Kurve, einfach möglich ist.
+Ich nehme an, das im PatientenRuheBildschirm alle Werte gleichzeitig dargestellt werden.
+Angezeigt wird (vermutlich) in der x-Richtung eine Zeiteinheit, normal können z.B. 5 bis 20 Sek. eingestellt sein.
+
+Das wird ein voller Bildschirm. 
+Es wäre gut wenn einzelne Kurven angezeigt werden können.
+Evtl. durch „eine Taste“ ein Sprung zum letzten Alarm-Ereignis-Wert einer Kurve einfach möglich ist.
 
 **Die x-Einheit kann geändert werden!? **
-Um die Herzkurve genauer zu betrachten, sollte die Zeit auch „kleiner“ als 5Sek. gewählt werden können. Um auch nur einen Ausschnitt eines Taktes zeigen zu können (wie klein, ist vom Messgerät/Frequenz und von med. Anforderungen abhängig).  
-Wenn ein max. Herz/Pulsschlag von 250 pro Minute bei Patienten angenommen wird. Sind es 
-60Sek./250 =0,24Sek für die Darstellung einer gesamten Kurve.  Dann sollte die x=Zeit auf 0,2Sek gespreizt werden können um eine gesamte Kurve darzustellen.
+
+Um die Herzkurve genauer zu betrachten, sollte die Zeit auch „kleiner“ als 5 Sek. gewählt werden können. Um auch nur einen Ausschnitt eines Taktes zeigen zu können (wie klein, ist vom Messgerät/Frequenz und von med. Anforderungen abhängig).
+Die Anzeige- und die Messvorgaben können unterschiedliche Anforderungen haben.
+  
+Wenn ein max. Herz/Pulsschlag von 250 pro Minute bei kranken Patienten angenommen wird, sind es 
+
+60Sek./250 =0,24Sek für die Darstellung einer gesamten Kurve. (Messfrequenz kann evtl. abweichen).  
+Dann sollte die x=Zeit auf <0,2Sek gespreizt werden können um eine Teil-Kurve darzustellen.
 Ob ein scrollen der Zeitachse sinnvoll ist, ist zu prüfen.
 Je nach Anzahl Pixel für x, also der Breite in Pixel für die Herz-KurvenAnzeige, ergibt sich die nötige Frequenz.
-Mit 800Pixel Breite für die Kurve wären 800Pixel in 0,24Sek anzuzeigen.
+Mit max. 800Pixel Breite für die Kurve wären 800Pixel in 0,24Sek anzuzeigen.
+
 Das sind 0,0003Sek. je Pixel also ca. 3.300Hz (AD-converter) für eine gesamte Kurve
 (bei 500PixelAnzeige-Auflösung  ca. 2,1kHz).
 
-Bei einem Puls von 75 können mit 1kHz 800 Pixel angezeigt werden.
+Bei einem Puls von 75, können mit 1kHz 800 Pixel gemessen und angezeigt werden.
 Ich sehe im Netz, das der „QRS-Komplexs“  <0,1s ist, aber auch, dass Q:<0,04s ausgewertet wird.
-Zudem sind Kurvenformen als Merkmale wichtig, die könnten bei langsamer Abtastrate oder kleiner Darstellung verloren gehen, oder mindestens verfälscht werden. Wie das bei Pixeln so üblich ist.
-_Ärzte gehen evtl. von den analogen Kurvenschreibern aus (oder vergleichbaren digitalen Systemen), die ein anderes Bild erstellen._
 
-Ich kenne noch nicht den geplanten Bildschirmaufbau und verwendeten Monitor
-Als Denk-Beispiel nehme ich mal den NX8048K070_011C 
+Zudem sind Kurvenformen als Merkmale wichtig, die könnten bei langsamer Abtastrate oder kleiner Darstellung verloren gehen, oder mindestens verfälscht werden. Wie das bei Pixeln so üblich ist.
+
+_Ärzte gehen evtl. von den analogen Kurvenschreibern aus (oder vergleichbaren digitalen Systemen), die ein anderes genaueres Bild erstellen._
+
+Ich kenne noch nicht den geplanten Bildschirmaufbau und mehme als Denk-Beispiel den NX8048K070_011C 
+
 7.0'' Nextion Enhanced HMI Resistive&Capacitive Touch Display with Enclosure
+
 mit  Display Ressolution von 800x480 für ca. 90€.
 
 
@@ -80,8 +91,10 @@ Fragen:
 - Ist die Lösung schon an anderer Stelle genauer beschrieben?
 - Mit den angenommen 1kHz wird das Signal bei Puls250 auf ca. drei Pixel „gestreckt“!? 
 - Da es einige Interpretationen bei einer EKG-Kurve gibt, ist die Frage wie hoch muss die Auflösung sein
-- Sind kurze Ausschläge und Kurvenformen mit kleinen Ausschlägen bei 1kHz sicher zu erkennen, wenn es evtl. nur 4 Pixel sind, die einen Kurventeil zeigen mit einer maximalen Spitze anzeigt, der ausgewertet wird. (wer geht bei vieren in der Mitte?)
+- Sind kurze Ausschläge und Kurvenformen mit kleinen Ausschlägen bei 1kHz sicher zu erkennen?
+- Wenn es evtl. nur 4 Pixel sind, die einen Kurventeil zeigen die eine kurze maximale Spitze anzeigt, wie wird die Spitze dargestellt? (wer geht bei vieren in der Mitte?)
 - Wenn genauer als 1kHz gemessen würde, muss dann die Kurve in der kleinen MonitorAuflösung „angepasst“ werden. So das die Maxwerte dargestellt werden, obwohl die Auflösung den Maxwert zufällig nicht zeigen würde?
 
 Ich möchte die Anforderungen nicht hoch treiben, sondern Fragen/wissen das 1kHz und die daraus folgende Auflösung ausreicht um Herz-Fehlfunktionen zu erkennen.
+
 Denn daraus ergibt sich ja die Speichermenge für die Langzeitaufzeichnung und die Datenmenge im Netz.
