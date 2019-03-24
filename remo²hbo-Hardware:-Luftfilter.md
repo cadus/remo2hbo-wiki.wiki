@@ -98,6 +98,7 @@ Das System soll „drucklos“ sein, um Messwerte nicht zu beeinflussen. Dennnoc
 
 Zu testen wäre, ob in einem geschlossenem System ein konstanter Überdruck das Messergebnis ändert. 
 Das wäre dann ja auch in Höhenlagen ein anderer gemessener Blutdruck. Ist das so relevant für Arzt/Patient das eine Korrektur erforderlich ist?
+
 Dazu ein Versuch: eine Flasche Bier, mit einem Restinhalt von 0,2l wird mit der Zunge und dem Mund abgedichtet. Dann geschütelt (inkl. Kopf) um den Innendruck zu erhöhen.
 Frage: bleibt es beim Messwert 0,2l?
 
