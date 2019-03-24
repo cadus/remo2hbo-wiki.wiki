@@ -65,12 +65,12 @@ Da nur ca. 500ml je Messvorgang hin und herbewegt werden, ist zu testen wie gro�
 Da PET-Flaschen weltweit vorhanden sind, ist es ein Lösungsvorschlag der lokal für einen Sandsturm aufgebaut werden kann.
 
 # Atemlos...
-Ein anderer Grundgedanke ist, saubere Luft (oder ein Gasgemisch = Ausatemluft) dem Blutdruckgerät zuzuführen. 
-Für die alten mechanischen Geräte, mit dem Gummiball, auf die sich Ärzte gern verlassen, schlage ich vor die saubere Ausatemluft zu nutzen. 
+Ein anderer Grundgedanke ist, saubere Luft dem Blutdruckgerät zuzuführen. 
+Für die alten mechanischen Geräte mit dem Gummiball, auf die sich Ärzte gern verlassen, schlage ich vor, saubere Ausatemluft zu nutzen. 
 Ausgeatmete Luft ist relativ sauber (siehe Nasenhaare usw.) 
 Die höhere Luftfeuchtigkeit ist für die Blutdruckgeräte kein Problem, weil nicht rostende Metalle für Tropeneinsätze verbaut sind. 
 ### Bauanleitung: 
-Einen Schlauchanschluss am Eingang des Gummiballs befestigen. An dem wird dann über einen Schlauch eine „geschlossene Plastikbeutel“ angebracht. Über einen zweiten Schlauchanschluss, an dem Beutel, mit einem Ventil (z.B. Fahrradventil oder Schlauchklemme) am Eingang, kann der Beutel aufgeblasen werden. 
+Einen Schlauchanschluss am Eingang des Gummiballs befestigen. An dem wird dann über einen Schlauch ein „geschlossener Plastikbeutel“ angebracht. Über einen zweiten Schlauchanschluss, an dem Beutel, mit einem Ventil (z.B. Fahrradventil oder Schlauchklemme) am Eingang, kann der Beutel aufgeblasen werden. 
 Für eine Messung wird die Luft aus dem Beutel gesaugt (500ml). Der Beutel muß für jede Messung gefüllt werden.
 Messergebnisse werden nicht beeinflusst oder einfach durch den Arzt erkannt. 
 _(Leider: einen Gummiball mit Schlauchanschluss, gibt es bei den dt. Herstellern boso oder ERKA nicht. Der wäre eine Sonderanfertigung für Sandstürme, aber denkbar)._
@@ -78,10 +78,10 @@ _(Leider: einen Gummiball mit Schlauchanschluss, gibt es bei den dt. Herstellern
 Atemluft kann auch in dem Flaschenfilter als erste Luft-Befüllung des Filters sinnvoll sein. 
 
 Vorteile: 
- * Bei diesen Lösungen fallen wenig Materialkosten an. (nicht berechenbar!)
- * Die Filter (zwischen den PET-Flaschen) müssen keine zertifizierten Teile sein, sondern einfache luftdurchlässige Stoffe. 
- * Die Systeme sind mit einfachen Mitteln in den Ländern und bei Bedarf zu bauen.
- * Mehr Filterstufen/Flaschen in einander stecken, verbessert Reinigung und Volumen.
+ * Bei diesen Lösungen fallen wenig Materialkosten an. (PET-Flaschen, Schläuche die evtl. auch schon in anderen Anwendungen benutzt wurden, Kleber. Die Gesamtkosten sind nicht berechenbar!)
+ * Die Filter (zwischen den PET-Flaschen) müssen keine zertifizierten Teile sein, sondern einfache luftdurchlässige Stoffe (Mundschutz, Mullbinde usw. haubtsache durchlässig). 
+ * Die Systeme sind mit einfachen Mitteln in den Ländern und bei Bedarf zu bauen (Bohrer, Messer, evtl. Lötkolben mit alter Spitze).
+ * Mehr Filterstufen/Flaschen in einander stecken, dass verbessert Reinigung und Volumen.(Es ist nur durch Test im Einsatzgebiet zu ermitteln)
 
 Nachteil: 
  * die Größe der Filtereinheit je Patient.
@@ -89,15 +89,16 @@ Nachteil:
 Auch hier, wäre es sinnvoll die Filterleistung durch Sensoren zu überwachen.
 
 # Schlappe Luft-Konserve 
-Ein einfaches Prinzip wäre, _einen_ Plastikbeutel an Ansaug- und Auslassanschluss anzubringen. Der Beutel ist vergleichbar mit einer Luft-Konserve und wird über einen Ventilanschluss einmalig, mit sauberer Atemluft etwa zur Hälfte, gefüllt. In unserm Beispiel ca. 1 Liter Luft, in einem 3 Liter Beutel.
+Ein einfaches Prinzip wäre, _einen_ Plastikbeutel am Ansaug- und Auslassanschluss anzubringen. Der Beutel ist vergleichbar mit einer Luft-Konserve und wird über einen Ventilanschluss einmalig, mit sauberer Atemluft etwa zur Hälfte, gefüllt. In unserm Beispiel ca. 1 Liter Luft, in einem 3 Liter Beutel.
 Ab jetzt ist es ein geschlossenes System.
 
 Beim messen wird die Luft in die Manschette gepumpt, und dann zurück in den Beutel. Der Beutel darf nicht leer und nicht voll werden. 
 Das System soll „drucklos“ sein, um Messwerte nicht zu beeinflussen. Dennnoch entsteht ein "geringer" Überdruck durch einfüllen von 1 Liter Atemluft. Wenn der Messwert zu stark beeinflusst wird, wäre ein weiterer Sensor erforderlich. Es muss sichergestellt sein das kein mechanischer Druck auf den Beutel ausgeübt wird. Es darf sich z.B. kein Patient drauflegen.
 (da ich den mechanischen Aufbau der Anlage nicht kenne ... nehmt es als Denkanstöße nicht als Lösung)
 
-Zu testen wäre, ob in einem geschlossenem System ein konstanter Überdruck das Messergebnis ändert.
-Dazu ein Versuch: eine Flasche Bier mit einem Restinhalt von 0,2l wird mit der Zunge abgedichtet. Dann geschütelt um den Innedruck zu erhöhen.
+Zu testen wäre, ob in einem geschlossenem System ein konstanter Überdruck das Messergebnis ändert. 
+Das wäre dann ja auch in Höhenlagen ein anderer gemessener Blutdruck. Ist das so relevant für Arzt/Patient das eine Korrektur erforderlich ist?
+Dazu ein Versuch: eine Flasche Bier, mit einem Restinhalt von 0,2l wird mit der Zunge und dem Mund abgedichtet. Dann geschütelt (inkl. Kopf) um den Innendruck zu erhöhen.
 Frage: bleibt es beim Messwert 0,2l?
 
 
