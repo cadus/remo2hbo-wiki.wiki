@@ -15,7 +15,7 @@ The signals should be collected at constant sampling rates. The four basic vital
 |----------------|---------|-------------|-------------------|-----------------|-----------------|-------|
 | Temperature     | °C      |    0.1         |     | 1 x per minute, >= 5 min 
 | arterial oxygen SpO2 | %       |   1%          | 1 kHz             | 2 x second       | 
-| Heart rate   | Hz      |     1 Hz      | 1 kHz             | from beat to beat | 
+| Heart rate   | Hz      |     1 Hz      | 1 kHz             | from beat to beat |        | siehe JBde
 | Blood pressure (NiBP) | mmHg    | 10 %          | 2 min             | every 2 minutes |         | siehe JBde
 | ECG          |  ???  | ???  | ???  |  ???  |   |    | 
 
