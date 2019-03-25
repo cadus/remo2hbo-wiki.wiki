@@ -103,9 +103,18 @@ Denn daraus ergibt sich ja die Speichermenge für die Langzeitaufzeichnung und d
 
 
 
-# 1,000Hz doch ausreichend 
+# 1,000Hz doch ausreichend !?!
 _(die Einschränkungen "gqrs-Funktion" kann ich nicht bewerten)_
 folgenden link gefunden
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6085204/
 Somit wäre eine Abtastrate ab 100 Hz ausreichend?
-Das spart Daten-Platz bei 5Min und den 24Std Aufzeichnungen, die wohl Standard sind.
+Das spart Daten-Platz bei 5Min und den 24Std Aufzeichnungen.
+
+Aber hier 
+https://www.researchgate.net/post/For_heart_rate_variability_analysis_is_it_better_to_use_an_EKG_with_a_1000_Hz_sampling_rate_or_is_250_Hz_fine
+
+gibt es auch die Meinung aus Graz das 8000Hz richtig sind, mindestens >=4000Hz.
+
+Ich habe da die Frage, soll auf einem 800Pixel breitem Bid nur eine Kurve dargestellt werden, oder mehrer.
+Also kurze hohe Spitzen mit gesamt 4 Pixel-Breite darstellen fällt eben schwer.
+Wenn man mit 8000Hz misst und dann interpoliert auf eine z.B. 100Hz Darstellung, sind die Spitzen sicher gemessen und können ausreichend dargestellt werden.
