@@ -53,14 +53,15 @@ _Analog ist es bei den anderen Werten._
 Ich nehme an, das im PatientenRuheBildschirm alle Werte gleichzeitig dargestellt werden.
 Angezeigt wird (vermutlich) in der x-Richtung eine Zeiteinheit, normal können z.B. 5 bis 20 Sek. eingestellt sein.
 
-Das wird ein voller Bildschirm. 
-Es wäre gut wenn einzelne Kurven angezeigt werden können.
-Evtl. durch „eine Taste“ ein Sprung zum letzten Alarm-Ereignis-Wert einer Kurve einfach möglich ist.
+Das wird ein voller Bildschirm.
+ 
+Es wäre schön wenn einzelne Kurven ausgewählt und angezeigt werden könnten.
 
-**Die x-Einheit kann geändert werden!? **
+Wird  z.B. ein Alarm durch die Heartrate ausgelöst, wäre es hilfreiche wenn durch „eine Taste“ ein Sprung zum letzten Alarm-Auslöser  möglich wäre. 
+
+**Die x-Achsen-Einheit in der Monitoranzeige kann geändert werden!? **
 
 Um die Herzkurve genauer zu betrachten, sollte die Zeit auch „kleiner“ als 5 Sek. gewählt werden können. Um auch nur einen Ausschnitt eines Taktes zeigen zu können (wie klein, ist vom Messgerät/Frequenz und von med. Anforderungen abhängig).
-Die Anzeige- und die Messvorgaben können unterschiedliche Anforderungen haben.
   
 Wenn ein max. Herz/Pulsschlag von 250 pro Minute bei kranken Patienten angenommen wird, sind es 
 
@@ -73,8 +74,9 @@ Mit max. 800Pixel Breite für die Kurve wären 800Pixel in 0,24Sek anzuzeigen.
 Das sind 0,0003Sek. je Pixel also ca. 3.300Hz (AD-converter) für eine gesamte Kurve
 (bei 500PixelAnzeige-Auflösung  ca. 2,1kHz).
 
-Bei einem Puls von 75, können mit 1kHz 800 Pixel gemessen und angezeigt werden.
-Ich sehe im Netz, das der „QRS-Komplexs“  <0,1s ist, aber auch, dass Q:<0,04s ausgewertet wird.
+Bei einem Puls von 75, können mit 1kHz ca. 800 Pixel gemessen und angezeigt werden.
+Die Anzeige- und die Messvorgaben können unterschiedliche Anforderungen haben.
+Ich sehe im Netz, das der „QRS-Komplex  <0,1s" ist, aber auch, dass "Q:<0,04s" ausgewertet wird. 
 
 Zudem sind Kurvenformen als Merkmale wichtig, die könnten bei langsamer Abtastrate oder kleiner Darstellung verloren gehen, oder mindestens verfälscht werden. Wie das bei Pixeln so üblich ist.
 
@@ -98,3 +100,12 @@ Fragen:
 Ich möchte die Anforderungen nicht hoch treiben, sondern Fragen/wissen das 1kHz und die daraus folgende Auflösung ausreicht um Herz-Fehlfunktionen zu erkennen.
 
 Denn daraus ergibt sich ja die Speichermenge für die Langzeitaufzeichnung und die Datenmenge im Netz.
+
+
+
+# 1,000Hz doch ausreichend 
+_(die Einschränkungen "gqrs-Funktion" kann ich nicht bewerten)_
+folgenden link gefunden
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6085204/
+Somit wäre eine Abtastrate ab 100 Hz ausreichend?
+Das spart Daten-Platz bei 5Min und den 24Std Aufzeichnungen, die wohl Standard sind.
