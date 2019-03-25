@@ -113,8 +113,12 @@ Das spart Daten-Platz bei 5Min und den 24Std Aufzeichnungen.
 Aber hier 
 https://www.researchgate.net/post/For_heart_rate_variability_analysis_is_it_better_to_use_an_EKG_with_a_1000_Hz_sampling_rate_or_is_250_Hz_fine
 
-gibt es auch die Meinung aus Graz das 8000Hz richtig sind, mindestens >=4000Hz.
+gibt es auch die Meinung das 8000Hz richtig sind, mindestens >=4000Hz.
+Hier wird über andere Einsatzgebiete (Labor, Klinik, Uni) diskutiert.
+Ich habe da die Frage, soll auf einem 800Pixel breitem Bild nur eine Kurve dargestellt werden, oder mehrer.
+Wenn wir größere Monitore mit höheren Auflösungen nutzen wollen sind Kosten, Leistung, Verfügbarkeit, Transport, Platz... auch größer.
+_Kurze hohe Spitzen mit gesamt 4 Pixel-Breite darstellen fällt eben schwer._
 
-Ich habe da die Frage, soll auf einem 800Pixel breitem Bid nur eine Kurve dargestellt werden, oder mehrer.
-Also kurze hohe Spitzen mit gesamt 4 Pixel-Breite darstellen fällt eben schwer.
-Wenn man mit 8000Hz misst und dann interpoliert auf eine z.B. 100Hz Darstellung, sind die Spitzen sicher gemessen und können ausreichend dargestellt werden.
+Wenn man mit 8000Hz misst und dann interpoliert auf eine z.B. 100Hz Darstellung, sind die Spitzen sicher gemessen und können ausreichend dargestellt werden. 
+Wir sollten in der Datenübertragung das sinnvolle Minimum anstreben.
+
