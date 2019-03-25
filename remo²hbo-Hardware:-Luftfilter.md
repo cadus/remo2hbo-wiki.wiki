@@ -79,7 +79,7 @@ Atemluft kann auch in dem Flaschenfilter als erste Luft-Befüllung des Filters s
 
 Vorteile: 
  * Bei diesen Lösungen fallen wenig Materialkosten an. (PET-Flaschen, Schläuche die evtl. auch schon in anderen Anwendungen benutzt wurden, Kleber. Die Gesamtkosten sind nicht berechenbar!)
- * Die Filter (zwischen den PET-Flaschen) müssen keine zertifizierten Teile sein, sondern einfache luftdurchlässige Stoffe (Mundschutz, Mullbinde usw. haubtsache durchlässig). 
+ * Die Filter (zwischen den PET-Flaschen) müssen keine zertifizierten Teile sein, sondern einfache luftdurchlässige Stoffe (Mundschutz, Mullbinde usw. hauptsache durchlässig). 
  * Die Systeme sind mit einfachen Mitteln in den Ländern und bei Bedarf zu bauen (Bohrer, Messer, evtl. Lötkolben mit alter Spitze).
  * Mehr Filterstufen/Flaschen in einander stecken, dass verbessert Reinigung und Volumen.(Es ist nur durch Test im Einsatzgebiet zu ermitteln)
 
