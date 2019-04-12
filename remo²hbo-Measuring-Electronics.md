@@ -25,7 +25,7 @@ The signals should be collected at constant sampling rates. The four basic vital
 # Possible Solution Suggestions:
 Please feel free to post your suggestions here or comment/post questions on existing suggestions posted by others.
 
-**A first solution was created by the initial team. The CAD-Files and list of materials as well as their costs is available [here](https://github.com/cadus/Vital-parameter-modules).**
+**A first solution was created by the initial team. The CAD-Files and list of materials as well as their costs is available [here](https://github.com/cadus/Vital-parameter-modules).** To view the EAGLE-files, you can download a free version of EAGLE [here](https://www.autodesk.de/products/eagle/free-download).
 
 
 #  *JBde
