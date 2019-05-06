@@ -13,7 +13,9 @@ This is the current signal display:
 ![Remo2hbo Oktopus Frontend](http://remo2hbo.f4.htw-berlin.de/images/remo2hbo_oktopus_frontend.png)
 The frontend was created using React js. For an introduction to React see [https://facebook.github.io/create-react-app/docs/getting-started](https://facebook.github.io/create-react-app/docs/getting-started).
 If you wish to work on the existing frontend, simply clone the github repository to your computer. Check to ensure that you also have [npm](https://www.npmjs.com/) – the package manager for javascript – installed. 
-Any changes you then make using an editor only become effective when you build the app again using npm. You therefore have to start npm in your terminal in the directory:
+Any changes you then make using an editor only become effective when you build the app again using npm. You therefore have to update the npm packages and then start npm in your terminal in the directory:
+
+`:~/remo2hbo_oktopus_frontend$ npm install`
 
 `:~/remo2hbo_oktopus_frontend$ npm start`
 
