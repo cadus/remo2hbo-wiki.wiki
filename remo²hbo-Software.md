@@ -19,11 +19,7 @@ Any changes you then make using an editor only become effective when you build t
 
 `:~/remo2hbo_oktopus_frontend$ npm start`
 
-Once you’ve made changes to the frontend, run the build:
-
-`~/remo2hbo_oktopus_frontend$ npm run build`
-
-Then reload the index.html in your browser to see the changes take effect.
+For an intro into integrating an event stream into a webapp see [this tutorial](https://auth0.com/blog/developing-real-time-web-applications-with-server-sent-events/).
 
 ## Existing Oktopus Backend
 In order to construct the Oktopus Operating System (Raspberry Pi image) that includes the frontend display introduced above, you need
