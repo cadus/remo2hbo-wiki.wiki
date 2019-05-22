@@ -1,5 +1,3 @@
-[German translation/ deutsche Übersetzung](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Display-(deutsch))
-
 # Technical Requirements
 ## Display of vital data on the patient box
 The visualization of vital data must be displayed on the display directly at the patient's bed. The patient box should display the vital data over the course of the past 8-12 hours. The patient box must be reset to standard values for new patients. The users on site must be able to configure the units.
