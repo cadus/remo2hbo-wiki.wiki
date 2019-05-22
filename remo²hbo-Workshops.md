@@ -27,4 +27,4 @@ Finally, the participants can now connect their smartphone (one per Raspberry Pi
 2.  Enable Bluetooth (WATCH OUT: make sure that you have enabled Internet connectivity via Bluetooth. Some phones do this automatically, some require an extra selection to be made) and connect with Oktopus.
 1.  Enter http://oktopus in your phone's browser.
 
-The signal display will now appear on your phone. The temperature should appear and can be changed by grasping the sensor into your hand. The temperature
+The signal display will now appear on your phone. The temperature should appear and can be changed by grasping the sensor into your hand. 
