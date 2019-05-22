@@ -9,4 +9,5 @@
     * [remo²hbo Hardware: Permanent Storage of Patient Data](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Permanent-Storage-of-Patient-Data)
 * [remo²hbo Measuring Electronics](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Measuring-Electronics)
 * [remo²hbo Workshops](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Workshops)
+* [remo²hbo Events](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Events)
 
