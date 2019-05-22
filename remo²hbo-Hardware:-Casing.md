@@ -1,5 +1,3 @@
-[German translation/ deutsche Übersetzung](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Geh%C3%A4use)
-
 # Technical requirements
 
 *Durability*: instrument must be shielded against moisture, water, fine dust particles,  and high temperatures. The following conditions apply:
