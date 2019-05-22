@@ -1,5 +1,3 @@
-[German translation/ deutsche Übersetzung](https://github.com/cadus/remo2hbo-wiki/wiki/remo%C2%B2hbo-Hardware:-Luftfilter)
-
 # Technical Requirements
 The blood pressure cuff for patients requires air to be pumped into and out of the casing. As this naturally creates problems with fine dust particles, the following questions are relevant:
 - Would it make sense to create an air filter made up of a maze-like structure? 
