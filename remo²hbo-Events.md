@@ -1,6 +1,6 @@
 # remo²hbo Public Events
 
-The remo²hbo Project is represented by researchers from the HTW University of Applied Sciences, the Beuth University of Applied Sciences and Cadus Redefine Global Solidarity e.V. 
+The remo²hbo Project is represented by researchers from the HTW University of Applied Sciences, the Beuth University of Applied Sciences, and Cadus Redefine Global Solidarity e.V. 
 
 Whenever possible, we like to present our progress publicly and introduce the basic ideas of the complex system of vital sign monitoring in simple workshops.
 
