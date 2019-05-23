@@ -8,4 +8,4 @@ Thus far this year, we've been present at the [re;publica 2019 in Berlin](https:
 
 Upcoming events include:
 * June 6, 2019 in Berlin: "Debate! Humanitarian Aid." at the Cadus Crisis Response Makerspace, Holzmarktstr. 19, 10243 Berlin at 8 p.m.
-* June 16, 2019 in Berlin: [Long Night of Science at the HTW](https://www.langenachtderwissenschaften.de/index.php?article_id=534)
+* June 15, 2019 in Berlin: [Long Night of Science at the HTW](https://www.langenachtderwissenschaften.de/index.php?article_id=534)
