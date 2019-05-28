@@ -6,7 +6,7 @@ This wiki aims to provide background information on the **technical requirements
 
 Furthermore, the wiki provides a space for community members to collect and share their ideas on solutions with regard to these requirements. 
 
-**The project board with all open issues of existing solutions for hardware and software components is available [here](https://github.com/orgs/cadus/projects/1).**
+**The project board with all open issues of existing solutions for hardware and software components is available [here](https://github.com/orgs/cadus/projects/1).** The project board is interlinked with existing repositories containing code and CAD-files for software and hardware components.
 
 ## General non-functional Requirements
 
