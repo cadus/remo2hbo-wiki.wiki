@@ -3,7 +3,7 @@ The existing software for the *signal display* of the remo²hbo - repairable pat
 * [Frontend (webapp) repository](https://github.com/cadus/remo2hbo_oktopus_frontend)
 * [Backend (raspi-image) repository ](https://github.com/cadus/remo2hbo_oktopus_boot)
 
-The current image can be downloaded for testing [here](https://redmine.f4.htw-berlin.de/owncloud/index.php/s/6XYWEb62KBo3KN4).
+**The current image can be downloaded for testing [here](https://redmine.f4.htw-berlin.de/owncloud/index.php/s/6XYWEb62KBo3KN4).**
 
 
 # Possible Solution Suggestions:
