@@ -2,7 +2,7 @@ If you want to print your own PCB boards or use the layout that has been created
 
 
 At Beuth University of Applied Sciences (use by students only!):
+
 [Laboratory for mechatronic manufacturing](http://labor.beuth-hochschule.de/fvm/)
-[Gauß Building
-Luxemburger Strasse 20a
-13353 Berlin](https://osm.org/go/0MZv7Dnci) 
+
+[Gauß Building, Luxemburger Strasse 20a, 13353 Berlin](https://osm.org/go/0MZv7Dnci) 
