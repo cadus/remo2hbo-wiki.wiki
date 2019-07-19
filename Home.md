@@ -6,7 +6,7 @@ This wiki aims to provide background information on the **technical requirements
 
 Furthermore, the wiki provides a space for community members to collect and share their ideas on solutions with regard to these requirements. 
 
-**The project board with all open issues of existing solutions for hardware and software components is available [here](https://github.com/orgs/cadus/projects/1).** The project board is interlinked with existing repositories containing code and CAD-files for software and hardware components.
+Finally, there already exists a prototype that has been developed by two Berlin-based universities. All technical information with regard to this prototype and the space for your contributions is described below in the section **Repositories of Prototype for Remo2hbo**.
 
 ## General non-functional Requirements
 
@@ -29,5 +29,7 @@ A prototype of the Remo2hbo project already exists and can be further worked on.
 * [Frontend Display Repository](https://github.com/cadus/remo2hbo_oktopus_frontend)
 
 Since the Operating System Repository only contains the scripts needed to build the system, if you don't want to develop this further, but simply want to use what has been developed, you can also download a finished system [here](https://redmine.f4.htw-berlin.de/owncloud/index.php/s/6XYWEb62KBo3KN4).
+
+**The project board with all open issues of existing solutions for hardware and software components is available [here](https://github.com/orgs/cadus/projects/1).** The project board is interlinked with the existing repositories containing code and CAD-files for software and hardware components. 
 
 
