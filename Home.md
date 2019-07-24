@@ -23,7 +23,7 @@ The units must be shock resistant during transport and use in the field.
 - Parts must be as interchangable as possible (versus durability)
 
 # Repositories of Prototype for Remo2hbo
-A prototype of the Remo2hbo project already exists and can be further worked on. The prototype consist of several circuit boards for processing ECG, heart rate, blood oxygen, temperature, and blood pressure.** A full documentation of the assembly of its electronic components is available [here](https://github.com/cadus/remo2hbo-wiki/blob/master/Bauanleitung_WiringPlan_komplett.pdf)**. The prototype also consists of an operating system based on Raspbian for a Raspberry Pi. This operating system contains a frontend interface to display the signal data. Each of these 3 parts of the prototype has a separate repository:
+A prototype of the Remo2hbo project already exists and can be further worked on. The prototype consist of several circuit boards for processing ECG, heart rate, blood oxygen, temperature, and blood pressure. **A full documentation of the assembly of its electronic components is available [here](https://github.com/cadus/remo2hbo-wiki/blob/master/Bauanleitung_WiringPlan_komplett.pdf)**. The prototype also consists of an operating system based on Raspbian for a Raspberry Pi. This operating system contains a frontend interface to display the signal data. Each of these 3 parts of the prototype has a separate repository:
 * [Biosignal Circuit Boards Repository](https://github.com/cadus/Vital-parameter-modules)
 * [Operating System Repository](https://github.com/cadus/remo2hbo_oktopus_boot)
 * [Frontend Display Repository](https://github.com/cadus/remo2hbo_oktopus_frontend)
